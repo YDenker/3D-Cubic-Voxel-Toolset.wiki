@@ -1,20 +1,20 @@
 # Welcome to the 3D-Cubic-Voxel-Toolset wiki!
 
-This wiki will include descriptions on things i have thought out thoroughly and will be unpdated over time.
+This wiki will include descriptions on things i have thought out thoroughly and will be updated over time.
 
 ***
 
-Files that we will be working with:
+<ins>Files formats that we will be working with:</ins>
 
-cubic voxel toolset file format (.cvt)
+cubic voxel toolset file (.cvt)
 
-cubic object file format (.cob)
+cubic voxel object file (.cvo)
 
 object format (.obj)
 
 ***
 
-The Editor:
+<ins>The Editor:</ins>
 
 Editor Window
 
