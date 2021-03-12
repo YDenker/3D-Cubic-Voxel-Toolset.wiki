@@ -4,15 +4,31 @@ This format is for exporting a simplified description of an 3D object containing
 
 ***
 
-The format structure is as follows
+The format structure is as follows:
 
-`document beginning`
-
-\#1 `name`,`dimension`,`cubeAmount`,`hasColor`,`hasTexture`\
-_e.g. dog,5,120,1,0_\
-\#2-n `coordinate`,`faces`*,`rgbcolor`,`texture`**\
-_\*[up,down,front,back,left,right]_\
-_\*\* [uvs for each face]_\
-_e.g. [1,1,3],[1,1,1,0,0,1],[255,128,128],[]_
-
+`document beginning`\
+\#1 `name`,`dimension`,`cubeAmount`,`hasColor`\
+\#2-n `coordinate`,`faces`,`RGBAcolor`\
 `document ending`
+
+### HEADER:
+`name` the name of the mesh\
+`dimension` length of the edge of each cube\
+`cubeAmount` how many surface cubes this mesh has\
+`hasColor` if the cubes are each colored
+### BODY:
+`coordinate` the coordinate of the cube\
+`faces` what faces are visible [up,down,front,back,left,right]\
+`RGBAcolor` red,blue,green and alpha channel
+
+***
+
+Additionally the format for the vermillion game engine is a bit different to optimzie file size. It will be binary coded as a .vmi file.\
+The format for each entry as a .vmi file is as follows:\
+`name` string\
+`dimension` float\
+`cubeAmount` int32\
+`hasColor` boolean\
+`coordinate` int16[3]\
+`faces` unsinged char\
+`rgbcolor` unsinged char[4]
