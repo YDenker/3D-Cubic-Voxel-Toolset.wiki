@@ -20,8 +20,6 @@ Editor Window
 
 Coloring Window
 
-Textureing Window
-
 Animation Window
 
 
