@@ -10,7 +10,7 @@ cubic voxel toolset file (.cvt)
 
 cubic voxel object file (.cvo)
 
-object format (.obj)
+vermillion engine file format (.vmi)
 
 ***
 
