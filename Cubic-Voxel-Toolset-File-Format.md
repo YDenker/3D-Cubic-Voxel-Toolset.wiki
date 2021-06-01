@@ -1,4 +1,4 @@
-# Cubic Voxel Object File Format (.cvo)
+# Cubic Voxel Toolset File Format (.cvt)
 
 This format is for exporting a simplified description of an 3D object containing only cubes. It is smaller then a .obj file because it operates per cube and not per vertex.
 
