@@ -8,8 +8,6 @@ This wiki will include descriptions on things i have thought out thoroughly and 
 
 cubic voxel toolset file (.cvt)
 
-cubic voxel object file (.cvo)
-
 vermillion engine file format (.vmi)
 
 ***
