@@ -6,7 +6,7 @@ This wiki will include descriptions on things i have thought out thoroughly and 
 
 <ins>Files formats that we will be working with:</ins>
 
-cubic voxel toolset file (.cvt)
+cubic voxel toolset file format (.cvt)
 
 vermillion engine file format (.vmi)
 
